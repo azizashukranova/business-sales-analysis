@@ -1,0 +1,8 @@
+date,product,region,units_sold,unit_price
+2024-01-01,Product A,North,10,20
+2024-01-05,Product B,South,8,25
+2024-02-01,Product A,East,15,20
+2024-02-10,Product C,West,5,30
+2024-03-03,Product B,North,12,25
+
+
